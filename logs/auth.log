@@ -1,0 +1,7 @@
+Dec 26 09:10:01 prod-web-01 sshd[1011]: Failed password for invalid user admin from 185.220.101.4 port 44122 ssh2
+Dec 26 09:10:03 prod-web-01 sshd[1012]: Failed password for root from 185.220.101.4 port 44124 ssh2
+Dec 26 09:10:05 prod-web-01 sshd[1013]: Failed password for root from 185.220.101.4 port 44126 ssh2
+Dec 26 09:10:07 prod-web-01 sshd[1014]: Failed password for invalid user test from 198.51.100.23 port 51200 ssh2
+Dec 26 09:10:09 prod-web-01 sshd[1015]: Failed password for root from 185.220.101.4 port 44128 ssh2
+Dec 26 09:10:12 prod-web-01 sshd[1016]: Accepted password for root from 185.220.101.4 port 44130 ssh2
+Dec 26 09:11:00 prod-web-01 sshd[1020]: Accepted publickey for devops from 10.0.1.15 port 55210 ssh2
